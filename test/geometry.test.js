@@ -229,6 +229,34 @@ describe('shapes the client lays out itself', () => {
     assert.ok(m.elements.every(e => e.rotation.angle === 45))
   })
 
+  it('draws an icicle as crossed planes, an attached one hanging from a plate of ice', () => {
+    const icicle = attached => generate({ name: 'icicle', props: { attached_bit: attached, dripstone_thickness: 'base', hanging: '1' }, collision: [[0.1, 0, 0.1, 0.9, 1, 0.9]] }, ctx('Icicle', { ref: p => p }))
+    assert.strictEqual(icicle('0').elements.length, 2)
+    assert.strictEqual(icicle('0').textures.cross, 'top')
+    const plate = icicle('1')
+    assert.deepStrictEqual([plate.elements.length, plate.textures.side, plate.textures.top], [7, 'east', 'textures/blocks/icicle_top'])
+  })
+
+  it('grows an ice crystal out of the block it is on', () => {
+    const crystal = face => generate({ name: 'ice_crystal', props: { 'minecraft:block_face': face }, collision: [] }, ctx('IceCrystal'))
+    assert.deepStrictEqual([crystal('up').x, crystal('up').y], [0, 0])
+    const [from, to] = rotateBox([8, 0, 8], [8, 1, 8], crystal('east').x, crystal('east').y)
+    assert.deepStrictEqual([Math.min(from[0], to[0]), Math.max(from[0], to[0])].map(Math.round), [0, 1])
+  })
+
+  it('draws a locked repeater with a bar of bedrock for the torch its delay moves', () => {
+    const repeater = locked => generate({ name: 'powered_repeater', props: { locked, repeater_delay: '3', 'minecraft:cardinal_direction': 'north' }, collision: [] }, ctx('Repeater', { ref: p => p }))
+    assert.strictEqual(repeater('0').textures.lock, undefined)
+    assert.strictEqual(repeater('1').textures.lock, 'textures/blocks/bedrock')
+    assert.deepStrictEqual([repeater('1').elements[2].from, repeater('1').elements[2].to], [[2, 2, 12], [14, 4, 14]])
+  })
+
+  it('connects redstone dust by its own state (1.26.60 on) as by its neighbours', () => {
+    const dust = prefix => generate({ name: 'redstone_wire', props: { [prefix + 'north']: 'up', [prefix + 'east']: 'side', [prefix + 'south']: 'none', [prefix + 'west']: 'none' }, collision: [] }, ctx('RedDust'))
+    assert.strictEqual(dust('redstone_').parts.length, 4)
+    assert.deepStrictEqual(dust('redstone_'), dust('minecraft:connection_'))
+  })
+
   it('draws an azalea with the plant among its faces inside it, not the potted textures', () => {
     const potted = ['potted_azalea_bush_top', 'azalea_top', 'azalea_side', 'potted_azalea_bush_side', 'potted_azalea_bush_plant', 'azalea_plant'].map(t => 'textures/blocks/' + t)
     const m = generate({ name: 'azalea', props: {}, collision: [[0, 0.5, 0, 1, 1, 1]] }, ctx('Azalea', { faces: potted }))

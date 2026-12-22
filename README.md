@@ -89,6 +89,9 @@ The generator of a state is chosen by the tessellator shape the client reports f
   (by count, dead ones without their tufts) and pointed dripstone (crossed planes of the texture of its thickness,
   hanging or standing): as the client lays them out, not their boxes (a small dripleaf's is the whole block, a fully
   tilted leaf has none);
+- icicles: crossed planes of the texture of their thickness, one attached to the block above it (`attached_bit`) under the
+  plate of `geometry.icicle_base`; ice crystals: crossed planes growing out of the block they are on;
+- a locked repeater (its states say so from 1.26.70): a bar of bedrock for the torch its delay moves;
 - pistons: the base 12 deep with the inside of its front, and the arm the client's block entity renderer draws, the
   head pushed out on its rod by the block entity's progress (`block_entity.Progress`); the arm's collision block draws
   nothing, as in the client. A piston's `facing_direction` runs 0 down, 1 up, 2 south, 3 north, 4 east, 5 west;
@@ -119,8 +122,8 @@ the newer clients' below them.
   of that file merged (1.19.60's `iron_golem.entity.json` is its spawn egg alone).
 - Materials come from `materials/*.material`; a source with none (bedrock-samples) takes them from
   `data/entity_materials.json`, the client's, resolved, per range of versions.
-- 1.26.51's client ships its particle effects compiled (binary `MCB` files): their text is Mojang's published pack of
-  the version (bedrock-samples), each checked against the compiled file (`lib/particles/compiled.js`).
+- From 1.26.51 the client ships its particle effects compiled (binary `MCB` files): their text is Mojang's published
+  pack of the version (bedrock-samples), each checked against the compiled file (`lib/particles/compiled.js`).
 - Every texture of `textures/models/armor/` is written too: before 1.26.10 the client drew armour in code, and the
   viewer draws it with the newest version's attachables where the version has their textures.
 
@@ -138,8 +141,9 @@ are keyed by those states in every version: a fence of an older version is writt
 and prismarine-viewer works them out from the neighbours where a block's state lacks them. Walls say their connections
 in every version.
 
-No version's states say a redstone dust's connections: its blockstate is keyed by `minecraft:connection_<side>`
-(`none`, `side`, `up`) in every version, a multipart of the parts the client draws: unconnected, the whole cross;
+From 1.26.60 a redstone dust's states say its connections (`redstone_north`...: `none`, `side`, `up`), and a chorus
+plant's its own (`minecraft:connection_up`...). Before, the dust's blockstate is keyed by `minecraft:connection_<side>` of
+the same values, which prismarine-viewer works out. In every version it is a multipart of the parts the client draws: unconnected, the whole cross;
 connected along one axis, the line across the block; else the cross's middle and an arm to each connected side; a
 line up the face of each block it climbs.
 

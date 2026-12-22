@@ -64,13 +64,15 @@
   "1.26.40",
   "1.26.45",
   "1.26.50",
-  "1.26.51"
+  "1.26.51",
+  "1.26.60",
+  "1.26.70"
  ],
  "materials": {
   "agent": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -81,7 +83,7 @@
   "allay": [
    {
     "versions": [
-     "1.18.30-1.26.51"
+     "1.18.30-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -95,7 +97,7 @@
   "armadillo": [
    {
     "versions": [
-     "1.20.60-1.26.51"
+     "1.20.60-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -109,7 +111,7 @@
   "armor_stand": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -123,7 +125,7 @@
   "arrow": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -137,7 +139,7 @@
   "axolotl": [
    {
     "versions": [
-     "1.17.0-1.26.51"
+     "1.17.0-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -151,7 +153,7 @@
   "axolotl_limbs": [
    {
     "versions": [
-     "1.17.0-1.26.51"
+     "1.17.0-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -177,7 +179,7 @@
   "bat": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -191,7 +193,7 @@
   "bat_v2": [
    {
     "versions": [
-     "1.20.50-1.26.51"
+     "1.20.50-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -203,7 +205,7 @@
   "bee": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -217,7 +219,7 @@
   "blaze_body": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_EMISSIVE",
@@ -229,7 +231,7 @@
   "blaze_head": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -244,7 +246,7 @@
   "bogged": [
    {
     "versions": [
-     "1.20.72-1.26.51"
+     "1.20.72-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -258,7 +260,7 @@
   "bogged_clothes": [
    {
     "versions": [
-     "1.20.72-1.26.51"
+     "1.20.72-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -272,7 +274,7 @@
   "breeze": [
    {
     "versions": [
-     "1.20.60-1.26.51"
+     "1.20.60-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -319,7 +321,7 @@
    },
    {
     "versions": [
-     "1.21.120-1.26.51"
+     "1.21.120-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -335,7 +337,7 @@
   "breeze_wind": [
    {
     "versions": [
-     "1.20.60-1.26.51"
+     "1.20.60-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -351,7 +353,7 @@
   "camel": [
    {
     "versions": [
-     "1.19.50-1.26.51"
+     "1.19.50-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -365,7 +367,7 @@
   "camera": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -376,7 +378,7 @@
   "cat": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -392,7 +394,7 @@
   "charged_creeper": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -409,7 +411,7 @@
   "chicken": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -420,7 +422,7 @@
   "chicken_cold": [
    {
     "versions": [
-     "1.21.70-1.26.51"
+     "1.21.70-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -434,7 +436,7 @@
   "chicken_legs": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -448,7 +450,7 @@
   "cod": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -462,7 +464,7 @@
   "copper_golem": [
    {
     "versions": [
-     "1.21.101-1.26.51"
+     "1.21.101-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -490,7 +492,7 @@
    },
    {
     "versions": [
-     "1.21.120-1.26.51"
+     "1.21.120-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -506,7 +508,7 @@
   "copper_golem_flower": [
    {
     "versions": [
-     "1.21.113-1.26.51"
+     "1.21.113-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -520,7 +522,7 @@
   "cow": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -531,7 +533,7 @@
   "cow_cold": [
    {
     "versions": [
-     "1.21.70-1.26.51"
+     "1.21.70-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -545,7 +547,7 @@
   "creaking": [
    {
     "versions": [
-     "1.21.50-1.26.51"
+     "1.21.50-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -576,7 +578,7 @@
    },
    {
     "versions": [
-     "1.21.120-1.26.51"
+     "1.21.120-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -592,7 +594,7 @@
   "creeper": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -603,7 +605,7 @@
   "cushion": [
    {
     "versions": [
-     "1.26.40-1.26.51"
+     "1.26.40-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -614,7 +616,7 @@
   "dolphin": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -625,7 +627,7 @@
   "drowned": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -640,7 +642,7 @@
   "egg": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -654,7 +656,7 @@
   "ender_crystal": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -668,7 +670,7 @@
   "ender_dragon": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -681,7 +683,7 @@
   "ender_pearl": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -695,7 +697,7 @@
   "enderman": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -710,7 +712,7 @@
   "enderman_invisible": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -726,7 +728,7 @@
   "endermite": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -740,7 +742,7 @@
   "entity_alphatest": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -754,7 +756,7 @@
   "entity_beam": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -770,7 +772,7 @@
   "entity_beam_additive": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "COLOR_BASED",
@@ -787,7 +789,7 @@
   "entity_dissolve_layer0.skinning": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "TINTED_ALPHA_TEST",
@@ -811,7 +813,7 @@
    },
    {
     "versions": [
-     "1.16.210-1.26.51"
+     "1.16.210-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST"
@@ -823,7 +825,7 @@
   "evoker": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -837,7 +839,7 @@
   "experience_orb": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -852,7 +854,7 @@
   "eye_of_ender_signal": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -866,7 +868,7 @@
   "fang": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -880,7 +882,7 @@
   "fireball": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -894,7 +896,7 @@
   "fireworks_rocket": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -908,7 +910,7 @@
   "fishing_hook": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -922,7 +924,7 @@
   "fox": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -933,7 +935,7 @@
   "frog": [
    {
     "versions": [
-     "1.18.12-1.26.51"
+     "1.18.12-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -947,7 +949,7 @@
   "ghast": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -962,7 +964,7 @@
   "glow_squid": [
    {
     "versions": [
-     "1.17.0-1.26.51"
+     "1.17.0-1.26.70"
     ],
     "defines": [
      "USE_EMISSIVE",
@@ -974,7 +976,7 @@
   "goat": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -988,7 +990,7 @@
   "guardian": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1002,7 +1004,7 @@
   "guardian_ghost": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_COLOR_MASK",
@@ -1016,7 +1018,7 @@
   "hoglin": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1044,7 +1046,7 @@
    },
    {
     "versions": [
-     "1.17.10-1.26.51"
+     "1.17.10-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1058,7 +1060,7 @@
   "horse_leather_armor": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1074,7 +1076,21 @@
   "husk": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
+    ],
+    "defines": [
+     "ALPHA_TEST",
+     "USE_OVERLAY"
+    ],
+    "states": [
+     "DisableCulling"
+    ]
+   }
+  ],
+  "ice_ball": [
+   {
+    "versions": [
+     "1.26.60-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1114,7 +1130,7 @@
    },
    {
     "versions": [
-     "1.18.12-1.26.51"
+     "1.18.12-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1129,7 +1145,7 @@
   "leash_knot": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -1140,7 +1156,7 @@
   "lingering_potion_enchanted": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1155,7 +1171,7 @@
   "llama": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_MULTITEXTURE",
@@ -1167,7 +1183,7 @@
   "llama_spit": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -1178,7 +1194,7 @@
   "magma_cube": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1193,7 +1209,7 @@
   "minecart": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1207,7 +1223,7 @@
   "mooshroom": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -1218,7 +1234,7 @@
   "nautilus": [
    {
     "versions": [
-     "1.21.132-1.26.51"
+     "1.21.132-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1232,7 +1248,7 @@
   "npc": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1246,7 +1262,7 @@
   "ocelot": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1260,7 +1276,7 @@
   "panda": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -1271,7 +1287,7 @@
   "parrot": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1285,7 +1301,7 @@
   "phantom": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1300,7 +1316,7 @@
   "phantom_invisible": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1316,7 +1332,7 @@
   "pig": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -1327,7 +1343,7 @@
   "pig_v3": [
    {
     "versions": [
-     "1.21.60-1.26.51"
+     "1.21.60-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1341,7 +1357,7 @@
   "piglin": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1355,7 +1371,7 @@
   "piglin_brute": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1369,7 +1385,7 @@
   "pillager": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1383,7 +1399,7 @@
   "player_animated": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1410,7 +1426,7 @@
    },
    {
     "versions": [
-     "1.19.20-1.26.51"
+     "1.19.20-1.26.70"
     ],
     "defines": [
      "USE_COLOR_MASK",
@@ -1425,7 +1441,7 @@
   "polar_bear": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -1436,7 +1452,7 @@
   "pufferfish": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1450,7 +1466,7 @@
   "rabbit": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -1461,7 +1477,7 @@
   "ravager": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1475,7 +1491,7 @@
   "salmon": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1489,7 +1505,7 @@
   "sheep": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_COLOR_MASK",
@@ -1503,7 +1519,7 @@
   "shulker": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1517,7 +1533,7 @@
   "shulker_bullet": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1531,7 +1547,7 @@
   "silverfish": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -1542,7 +1558,7 @@
   "silverfish_layers": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1556,7 +1572,7 @@
   "skeleton": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1570,7 +1586,7 @@
   "slime": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1584,7 +1600,7 @@
   "slime_outer": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -1597,7 +1613,7 @@
   "sniffer": [
    {
     "versions": [
-     "1.19.70-1.26.51"
+     "1.19.70-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1611,7 +1627,7 @@
   "snow_golem": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -1622,7 +1638,7 @@
   "snow_golem_pumpkin": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -1633,7 +1649,7 @@
   "snowball": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1647,7 +1663,7 @@
   "spider": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1662,7 +1678,7 @@
   "spider_invisible": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1678,7 +1694,7 @@
   "splash_potion_enchanted": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1693,7 +1709,7 @@
   "squid": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -1704,7 +1720,7 @@
   "stray": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1718,7 +1734,7 @@
   "stray_clothes": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1732,7 +1748,7 @@
   "strider": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1746,7 +1762,7 @@
   "sulfur_cube": [
    {
     "versions": [
-     "1.26.20-1.26.51"
+     "1.26.20-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1760,7 +1776,7 @@
   "sulfur_cube_outer": [
    {
     "versions": [
-     "1.26.20-1.26.51"
+     "1.26.20-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -1773,7 +1789,7 @@
   "tadpole": [
    {
     "versions": [
-     "1.18.12-1.26.51"
+     "1.18.12-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1787,7 +1803,7 @@
   "tropicalfish": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1804,7 +1820,7 @@
   "turtle": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_OVERLAY"
@@ -1815,7 +1831,7 @@
   "vex": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1829,7 +1845,7 @@
   "villager": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1843,7 +1859,7 @@
   "villager_v2": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1858,7 +1874,7 @@
   "villager_v2_masked": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1874,7 +1890,7 @@
   "vindicator": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1888,7 +1904,7 @@
   "wandering_trader": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1902,7 +1918,7 @@
   "warden": [
    {
     "versions": [
-     "1.18.30-1.26.51"
+     "1.18.30-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1946,7 +1962,7 @@
    },
    {
     "versions": [
-     "1.21.101-1.26.51"
+     "1.21.101-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1965,7 +1981,7 @@
   "witch": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1979,7 +1995,7 @@
   "wither_boss": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -1993,7 +2009,7 @@
   "wither_boss_armor": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -2010,7 +2026,7 @@
   "wither_skull": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -2024,7 +2040,7 @@
   "wolf": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "USE_COLOR_MASK",
@@ -2050,7 +2066,7 @@
    },
    {
     "versions": [
-     "1.20.80-1.26.51"
+     "1.20.80-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -2067,7 +2083,7 @@
   "xp_bottle": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -2082,7 +2098,7 @@
   "zoglin": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -2096,7 +2112,7 @@
   "zombie": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -2110,7 +2126,7 @@
   "zombie_villager": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -2124,7 +2140,7 @@
   "zombie_villager_v2": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",
@@ -2139,7 +2155,7 @@
   "zombie_villager_v2_masked": [
    {
     "versions": [
-     "1.16.201-1.26.51"
+     "1.16.201-1.26.70"
     ],
     "defines": [
      "ALPHA_TEST",

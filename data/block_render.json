@@ -455,6 +455,10 @@
   "brick_wall": {
    "shape": "Wall"
   },
+  "brittle_ice": {
+   "shape": "Block",
+   "layer": "blend"
+  },
   "brown_candle": {
    "shape": "Candle"
   },
@@ -555,6 +559,21 @@
   },
   "calcite": {
    "shape": "Block"
+  },
+  "calcite_double_slab": {
+   "shape": "Block"
+  },
+  "calcite_pillar": {
+   "shape": "Tree"
+  },
+  "calcite_slab": {
+   "shape": "BlockHalf"
+  },
+  "calcite_stairs": {
+   "shape": "Stairs"
+  },
+  "calcite_wall": {
+   "shape": "Wall"
   },
   "calibrated_sculk_sensor": {
    "shape": "CalibratedSculkSensor",
@@ -687,6 +706,9 @@
   "chiseled_nether_bricks": {
    "shape": "Block"
   },
+  "chiseled_packed_ice": {
+   "shape": "Block"
+  },
   "chiseled_polished_blackstone": {
    "shape": "Block"
   },
@@ -700,6 +722,9 @@
    "shape": "Block"
   },
   "chiseled_sandstone": {
+   "shape": "Block"
+  },
+  "chiseled_soulshale": {
    "shape": "Block"
   },
   "chiseled_stone_bricks": {
@@ -1313,6 +1338,9 @@
    "shape": "Block"
   },
   "dirt_with_roots": {
+   "shape": "Block"
+  },
+  "disc_press": {
    "shape": "Block"
   },
   "dispenser": {
@@ -2219,6 +2247,14 @@
    "shape": "Block",
    "layer": "blend"
   },
+  "ice_crystal": {
+   "shape": "IceCrystal",
+   "layer": "cutout"
+  },
+  "icicle": {
+   "shape": "Icicle",
+   "layer": "cutout"
+  },
   "infested_chiseled_stone_bricks": {
    "shape": "Block"
   },
@@ -3069,6 +3105,21 @@
   "packed_ice": {
    "shape": "Block"
   },
+  "packed_ice_brick_double_slab": {
+   "shape": "Block"
+  },
+  "packed_ice_brick_slab": {
+   "shape": "BlockHalf"
+  },
+  "packed_ice_brick_stairs": {
+   "shape": "Stairs"
+  },
+  "packed_ice_brick_wall": {
+   "shape": "Wall"
+  },
+  "packed_ice_bricks": {
+   "shape": "Block"
+  },
   "packed_mud": {
    "shape": "Block"
   },
@@ -3290,6 +3341,36 @@
    "shape": "Stairs"
   },
   "polished_blackstone_wall": {
+   "shape": "Wall"
+  },
+  "polished_calcite": {
+   "shape": "Block"
+  },
+  "polished_calcite_brick_double_slab": {
+   "shape": "Block"
+  },
+  "polished_calcite_brick_slab": {
+   "shape": "BlockHalf"
+  },
+  "polished_calcite_brick_stairs": {
+   "shape": "Stairs"
+  },
+  "polished_calcite_brick_wall": {
+   "shape": "Wall"
+  },
+  "polished_calcite_bricks": {
+   "shape": "Block"
+  },
+  "polished_calcite_double_slab": {
+   "shape": "Block"
+  },
+  "polished_calcite_slab": {
+   "shape": "BlockHalf"
+  },
+  "polished_calcite_stairs": {
+   "shape": "Stairs"
+  },
+  "polished_calcite_wall": {
    "shape": "Wall"
   },
   "polished_cinnabar": {
@@ -3902,6 +3983,21 @@
    "shape": "SnifferEgg"
   },
   "snow": {
+   "shape": "Block"
+  },
+  "snow_brick_double_slab": {
+   "shape": "Block"
+  },
+  "snow_brick_slab": {
+   "shape": "BlockHalf"
+  },
+  "snow_brick_stairs": {
+   "shape": "Stairs"
+  },
+  "snow_brick_wall": {
+   "shape": "Wall"
+  },
+  "snow_bricks": {
    "shape": "Block"
   },
   "snow_layer": {
